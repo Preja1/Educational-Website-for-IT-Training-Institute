@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apply | Coding Center</title>
+    <link rel="stylesheet" href="style.css" type="text/css">
+
+
+</head>
+<body>
+
+    <header class="header">
+        <div class="row">
+            <a href="#" class="site-logo">Code.com</a>
+        </div>
+    </header>
+
+    <main>
+        <div class="form-container">
+            <h2 class="page-title">Application Form</h2>
+
+            <form action="#" method="post">
+                <label>Full Name</label>
+                <input type="text" name="fullname" required>
+
+                <label>Email</label>
+                <input type="email" name="email" required>
+
+                <label>Phone</label>
+                <input type="text" name="phone" required>
+
+                <label>Select Course</label>
+                <select name="course" required>
+                    <option value="">-- Choose Course --</option>
+                    <option>Software Development</option>
+                    <option>UI/UX Design</option>
+                    <option>Frontend Development</option>
+                    <option>Full Stack Development</option>
+                    <option>Web Development</option>
+                    <option>Python Programming</option>
+                    <option>Java Programming</option>
+                    <option>Mobile App Development</option>
+                    <option>Data Science</option>
+                    <option>Graphics Design</option>
+                </select>
+
+                <label>Message (Optional)</label>
+                <textarea name="message" rows="4"></textarea>
+
+                <button type="submit" name="submit">Submit Application</button>
+            </form>
+            <div class="success-message" id="successMsg">
+            Successfully Applied!
+        </div>
+        </div>
+    </main>
+
+</body>
+</html>
