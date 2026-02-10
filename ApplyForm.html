@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,6 +9,7 @@
 
 
 </head>
+
 <body>
 
     <header class="header">
@@ -20,7 +22,8 @@
         <div class="form-container">
             <h2 class="page-title">Application Form</h2>
 
-            <form action="#" method="post">
+
+            <form id="applyForm" method="POST">
                 <label>Full Name</label>
                 <input type="text" name="fullname" required>
 
@@ -48,13 +51,18 @@
                 <label>Message (Optional)</label>
                 <textarea name="message" rows="4"></textarea>
 
-                <button type="submit" name="submit">Submit Application</button>
+                <button type="submit">Submit Application</button>
+                <div class="success-message" id="successMsg" style="display:none;">
+                    Successfully Applied!
+                </div>
             </form>
-            <div class="success-message" id="successMsg">
-            Successfully Applied!
-        </div>
+
+
+
+            <script src="script.js" type="text/javascript"></script>
         </div>
     </main>
 
 </body>
+
 </html>
